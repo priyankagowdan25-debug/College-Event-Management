@@ -1,0 +1,14 @@
+Event: Annual Day
+Date: 10-12-2026
+Time: 10:00 AM
+Venue: College Auditorium
+
+Event: Technical Fest
+Date: 15-12-2026
+Time: 09:00 AM
+Venue: Computer Lab
+
+Event: Sports Day
+Date: 20-12-2026
+Time: 08:00 AM
+Venue: College Ground
