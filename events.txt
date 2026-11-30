@@ -1,3 +1,5 @@
 1. Annual Day - Cultural Program
 2. Technical Fest - Coding Competition
 3. Sports Day - Annual Sports Meet
+4. Science Exhibition - Project Display
+5. Workshop - Web Development Training
